@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional - Julian Lozano</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+    <canvas id="matrixCanvas"></canvas>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="profile-header">
+                <div class="avatar-container">
+                    <img src="./img/perfil.jpg" alt="Julian Felipe Lozano" class="avatar-img" id="avatarTrigger" style="cursor: pointer;">
+                </div>
+                <h2>Julian Felipe Lozano</h2>
+                <p class="role">Desarrollador de Software</p>
+            </div>
+            
+            <div class="sidebar-section">
+                <h4>Contacto</h4>
+                <div class="info-item">📍 Bogotá, Colombia</div>
+                <div class="info-item">✉️ julianlozano694@gmail.com</div>
+                <div class="info-item">📱 +57 320 880 0776</div>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Redes</h4>
+                <div class="info-item">🔗 <a href="https://github.com" target="_blank" style="color: #38bdf8; text-decoration: none;">github.com/JulianLozano</a></div>
+            </div>
+
+            <div class="sidebar-section brand-box">
+                <h4>🎨 Manual de Marca</h4>
+                <p class="brand-text">Proyecto: <strong>Confisofw</strong></p>
+                <div class="palette">
+                    <span class="swatch c1" title="Fondo Oscuro"></span>
+                    <span class="swatch c2" title="Superficie"></span>
+                    <span class="swatch c3" title="Acento Azul"></span>
+                    <span class="swatch c4" title="Texto Blanco"></span>
+                </div>
+                <p class="brand-text" style="font-size: 0.75rem; margin-top: 0.5rem;">
+                    <strong>Fuentes:</strong> Segoe UI / Sans-serif<br>
+                    <strong>Logo:</strong> Monograma geométrico minimalista (CF) que representa la solidez del desarrollo de software estructurado.
+                </p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <section class="panel-card">
+                <h3 class="section-title">Perfil Profesional</h3>
+                <p>Tecnólogo en Análisis y Desarrollo de Software con sólida formación en el ciclo de vida del desarrollo de aplicaciones web y de escritorio. Capacitado para el diseño conceptual, modelado de bases de datos relacionales y la implementación de arquitecturas limpias y estructuradas. Enfocado en la eficiencia del código y en la resolución de problemas técnicos mediante soluciones escalables.</p>
+                <p>Con un interés constante en optimizar la experiencia de usuario y la lógica de negocio, buscando integrar buenas prácticas de desarrollo para aportar valor técnico y operativo dentro de equipos de TI ágiles.</p>
+            </section>
+
+            <section class="panel-card">
+                <h3 class="section-title">Habilidades Técnicas & Laborales</h3>
+                
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h4>Software & Desarrollo</h4>
+                        <div class="skill-item">
+                            <div class="skill-names"><span>C# / .NET / SQL</span><span class="pct">75%</span></div>
+                            <div class="progress-track"><div class="progress-fill" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-names"><span>HTML5 / CSS3 / JavaScript</span><span class="pct">80%</span></div>
+                            <div class="progress-track"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Hardware & Entornos</h4>
+                        <div class="skill-item">
+                            <div class="skill-names"><span>Soporte Técnico e Infraestructura</span><span class="pct">70%</span></div>
+                            <div class="progress-track"><div class="progress-fill" style="width: 70%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-names"><span>Git / GitHub / XAMPP</span><span class="pct">85%</span></div>
+                            <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group" style="margin-top: 1.5rem;">
+                    <h4>Habilidades Blandas</h4>
+                    <div class="skill-item">
+                        <div class="skill-names"><span>Pensamiento Analítico & Resolución de Problemas</span><span class="pct">90%</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel-card">
+                <h3 class="section-title">Proyectos Destacados</h3>
+                <div class="projects-container">
+                    <div class="project-card">
+                        <h5>Confisofw</h5>
+                        <p>Plataforma web enfocada en subastas de café y papelería virtual. Desarrollo integral que abarca desde el análisis de requerimientos, diseño arquitectónico, modelado de bases de datos relacionales hasta la maquetación de la interfaz.</p>
+                    </div>
+                    <div class="project-card">
+                        <h5>Análisis de Colorimetría Estacional</h5>
+                        <p>Sitio web interactivo estructurado para la aplicación práctica de la teoría del color y análisis personalizado, implementando metodologías de diseño y optimización visual.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel-card">
+                <h3 class="section-title">Actividades Adicionales & Tiempo Libre</h3>
+                <div class="hobbies-container">
+                    <div class="hobby-tag">
+                        <strong>🏀 Deportes de Equipo (Basketball y Volleyball):</strong> Aportan disciplina, comunicación asertiva y alta capacidad de respuesta bajo presión.
+                        <button id="openSportsBtn" class="btn-primary" style="margin-top: 10px; display: block;">Ver Galería y Beneficios</button>
+                    </div>
+                    <div class="hobby-tag">
+                        <strong>🏋️ Cultura Física:</strong> Entrenamiento regular en el gimnasio enfocado en constancia, resiliencia y fijación estricta de metas a largo plazo.
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Foto de perfil ampliada">
+    </div>
+
+    <div id="sportsModal" class="modal">
+        <div class="modal-body-content">
+            <span class="sports-close">&times;</span>
+            <h3>🏀 Basketball: Mi Canalizador Contra el Sedentarismo</h3>
+            
+            <div class="sports-flex">
+                <div class="sports-gallery-grid">
+                    <div class="img-large-wrapper">
+                        <img src="./img/basquet1.jpg" alt="Basketball principal" class="gallery-img main-img">
+                    </div>
+                    <div class="img-thumbs-wrapper">
+                        <img src="./img/basquet2.jpg" alt="Basketball 2" class="gallery-img thumb-img">
+                        <img src="./img/basquet3.jpg" alt="Basketball 3" class="gallery-img thumb-img">
+                        <img src="./img/basquet4.jpg" alt="Basketball 4" class="gallery-img thumb-img">
+                        <img src="./img/basquet5.jpg" alt="Basketball 5" class="gallery-img thumb-img">
+                    </div>
+                </div>
+
+                <div class="sports-text-box">
+                    <h4>¿Por qué es vital para un programador?</h4>
+                    <p>Pasar largas jornadas frente a la pantalla escribiendo código en entornos como .NET o bases de datos SQL genera una alta carga cognitiva y un desgaste físico evidente debido a la postura estática.</p>
+                    <p>El basketball actúa como el <strong>canalizador perfecto</strong> por tres razones clave:</p>
+                    <ul>
+                        <li><strong>Activación Cardiovascular Activa:</strong> Contrarresta las horas de inactividad en la silla, mejorando la circulación y la postura.</li>
+                        <li><strong>Reset Mental Completo:</strong> Al requerir un enfoque táctico inmediato en la cancha, obliga al cerebro a desconectarse de la lógica del código, reduciendo drásticamente el estrés y previniendo el síndrome de Burnout.</li>
+                        <li><strong>Reflejo de Habilidades Blandas:</strong> La toma de decisiones en fracciones de segundo y la distribución del juego en equipo se trasladan directamente a la sinergia que se necesita en un equipo de desarrollo ágil.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
