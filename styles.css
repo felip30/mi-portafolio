@@ -420,3 +420,28 @@ body {
     .sports-flex { flex-direction: column; }
     .sports-gallery-grid { max-width: 100%; }
 }
+/* Botón Cyberpunk para descargar PDF */
+.download-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: rgba(0, 255, 65, 0.1);
+    color: #00ff41;
+    border: 1px solid #00ff41;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.2);
+}
+
+.download-btn i {
+    margin-right: 8px;
+}
+
+.download-btn:hover {
+    background: #00ff41;
+    color: #000000;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.6);
+    cursor: pointer;
+}
